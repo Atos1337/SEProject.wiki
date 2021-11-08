@@ -7,7 +7,7 @@
 * What to do with the cubs
 
 
-## why are we the best?
+## Why are we the best?
 
 * Filters by breed, age, location and mandatory download of breed certificates.
 * We have trained couriers who can take tests or deliver your pet at your home.
