@@ -1,4 +1,4 @@
-## What problems we solve?
+# What problems we solve?
 
 * Find partner
 * Сhecking pedigree and health
@@ -7,7 +7,7 @@
 * What to do with the cubs
 
 
-## Why are we the best?
+# Why are we the best?
 
 * Filters by breed, age, location and mandatory download of breed certificates.
 * We have trained couriers who can take tests or deliver your pet at your home.
