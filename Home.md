@@ -1,1 +1,2 @@
-Welcome to the SEProject wiki!
+# Welcome to SEProject wiki!
+## See pages for more info ->
