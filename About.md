@@ -1,1 +1,1 @@
-Our description
+This is service that allows users to buy and sell pets.
