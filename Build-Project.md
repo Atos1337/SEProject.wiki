@@ -1,4 +1,4 @@
-Run this command in the terminal
+For building project run this command in the terminal
 
 ```
 ./gradlew build
